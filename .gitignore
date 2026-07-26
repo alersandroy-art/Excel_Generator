@@ -1,0 +1,27 @@
+# Виртуальное окружение и кэш
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Секреты и локальные настройки
+.env
+*.pem
+
+# JSON-ключи сервисных аккаунтов Google
+*.json
+!package.json
+
+# Служебные / IDE
+.vscode/
+.idea/
+*.xlsx
+.DS_Store
+Thumbs.db
